@@ -1,0 +1,2 @@
+How can I export a project report as a PDF?
+I have looked through the settings menu but cannot find an export option.

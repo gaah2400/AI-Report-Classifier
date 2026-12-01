@@ -1,0 +1,4 @@
+filename,category,explanation
+bug_report.txt,Bug,"The login button stopping responding and the error message appearing only after refreshing the page are issues that affect the usability and reliability of the software, which fits the definition of a bug."
+feature_request.txt,Feature Request,"The report suggests adding a feature (dark mode setting) to the application, which is a request for a new functionality."
+question.txt,Feature Request,The user is requesting a feature (exporting a project report as a PDF) that they believe should be available in the settings menu.

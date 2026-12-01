@@ -1,0 +1,2 @@
+Please add a dark mode setting to the application.
+It should follow the system theme and also allow users to select a theme manually.

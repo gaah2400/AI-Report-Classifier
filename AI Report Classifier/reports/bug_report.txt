@@ -1,0 +1,3 @@
+The login button stops responding after an invalid password is entered.
+The error message appears only after refreshing the page. This happens every
+time on Chrome and Firefox.
